@@ -51,4 +51,4 @@ U poglavlju 5 ćemo vizualno prikazati izgled softverskog rješenja AuGo.
 ### 4.6. Ostalo
 
 ## 5. Skice zaslona
-
+skica
