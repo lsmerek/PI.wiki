@@ -41,8 +41,9 @@ U AuGo softverskom rješenju će biti moguće sljedeće mogućnosti:
 * Prijava radnika u sustav
 * Odabir službenog vozila za poslovno korištenje
 * Slanje zahtjeva korištenja vozila
-* Odobravanje/odbijanje zahtjeva
+* Odobravanje ili odbijanje zahtjeva
 * Pregled stanja službenog vozila
+* Promjena stanja vozila
 
 ### 2.3. Karakteristike korisnika
 Softversko rješenje AuGo će koristiti dvije vrste korisnika, zaposlenici i voditelji. Korisnička uloga voditelj će imati veća prava od korisničke uloge zaposlenik. Zaposlenici će moći vidjeti koja su vozila u uporabi, na servisu ili moguće korištenje. Za one koje imaju moguća korištenja mogu poslati zahtjev za uporabu. Voditelji mogu vidjeti koji zaposlenik vozi koje vozilo i povijest vožnje na svakom vozilo kao i trenutačno stanje svakog vozila (kilometraža, zadnji datum servisiranja i registracije). Još mogu odobravati i odbijati zahtjeve zaposlenika. Svaki će se radnik morati prijaviti u sustav da se može pratiti koja je osoba koristila koje vozilo na koliko dugo. Voditelji će morati imati napredniju računalnu i tehničku pismenost od zaposlenika.
@@ -57,7 +58,118 @@ Ne očekuju se nikakve izmjene zahtjeva niti krucijalne promjene za mijenjanje s
 Nema još nekih aspekta za dodatno obrazloženje.
 
 ## 3. Funkcionalni zahtjev
+Identifikator|FZ-1
+-|-
+Zahtjev|Prijava radnika u sustav
+Obrazloženje|Svaki radnik bio on voditelj ili običan zaposlenik se mora prijaviti u sustav
+Način provjere|Upis valjanih podataka omogućuje ulaz u sustav dok krivo ispisani podatci ne dopuštaju korisniku ulaz u sustav
+Prioritet|1
+Izvor|Voditelj i zaposlenici voznog parka
+
+Identifikator|FZ-2
+-|-
+Zahtjev|Sustav će omogućiti prikaz svih službenih vozila u sustavu
+Obrazloženje|U sustavu trebaju biti prikazani sva moguća vozila makar su u upotrebi ili na servisu
+Način provjere|Moguć će biti pregled svih vozila te odabir bilo kojeg vozila koje se može odabrati na strani zaposlenika
+Prioritet|1
+Izvor|Voditelj i zaposlenici voznog parka
+
+Identifikator|FZ-3
+-|-
+Zahtjev|Za svakog zaposlenika, sustav će omogućiti odabir svakog vozila za rezervaciju
+Obrazloženje|Zaposlenici trebaju imati način rezervirati auto, a da se to ne radi ručno
+Način provjere|Svaki zaposlenik može odabrati auto koji želi ako nije u uporabi ili na servisu
+Prioritet|1
+Izvor|Zaposlenici voznog parka
+
+Identifikator|FZ-4
+-|-
+Zahtjev|Za svakog zaposlenika, sustav omogućuje slanje zahtjeva za rezervaciju automobila
+Obrazloženje|Potrebno je ispuniti zahtjev u kojem se nalaze svi potrebni podatci za zapisivanje
+Način provjere|Kada je zaposlenik odabrao auto upisuje datum odlaska i dolaska, maksimalnu kilometražu koju misli iskoristiti, mjesto na koje misli otići i razlog uzimanja vozila. Osnovne podatke kao ime i prezime sustav automatski zapisuje kada se šalje zahtjev voditelju
+Prioritet|1
+Izvor|Zaposlenici voznog parka
+
+Identifikator|FZ-5
+-|-
+Zahtjev|Za svakog voditelja, sustav omogućuje primanje i odbijanje ili odobravanje zahtjeva
+Obrazloženje|Potrebno je odabrati je li svaki zahtjev dovoljno valjan ili je li auto dostupan
+Način provjere|Kada zaposlenik pošalje zahtjev voditelj može pregledati zahtjev te ga odobriti ili odbiti
+Prioritet|1
+Izvor|Voditelj voznog parka
+
+Identifikator|FZ-6
+-|-
+Zahtjev|Sustav omogućava prestanak korištenja nekog automobila
+Obrazloženje|Ako je zaposlenik ima službeni auto u sistemu tog zaposlenika piše da koristi službeni auto te je potrebna mogućnost prestanka korištenja kada zaposleniku više nije potreban auto
+Način provjere|Kada je vrijeme zaposlenik pritišće gumb da u sistemu ne piše da koristi vozilo. Također treba unijeti točnu kilometražu koju je zaposlenik prošao za točno praćenje korištenja automobila
+Prioritet|1
+Izvor|Zaposlenik voznog parka
+
+Identifikator|FZ-7
+-|-
+Zahtjev|Sustav omogućava pregled svakog službenog vozila
+Obrazloženje|Kako bi voditelji lakše pratili stanje vozila mogu odabrati vozilo i pregledati njegovo stanje
+Način provjere|Korisnik odabire vozilo po želji te piše je li vozilo u uporabi ili servisu, Kada je zadnji put bio registriran i na servisu te povijest osoba koje su vozile to vozilo uključujući njihove zahtjeve.
+Prioritet|2
+Izvor|Voditelj voznog parka
+
+Identifikator|FZ-8
+-|-
+Zahtjev|Samo za voditelje, sustav omogućuje promjenu stanja vozila
+Obrazloženje|Ako je vozilo izvan upotrebe potrebno je to prikazati svim zaposlenicima
+Način provjere|Ako je vozilo u upotrebi već nekog zaposlenika sistem automatski zapisuje da je vozilo u upotrebi kada voditelj odobrava zahtjev te ime i prezime osobe koja ga koristi. Ako je autu potreban servis ili ako ističe registracija voditelji mogu odabrati službeno vozilo te promijeniti stanje iz moguće korištenje u na servisu
+Prioritet|2
+Izvor|Voditelj voznog parka
+
+Identifikator|FZ-9
+-|-
+Zahtjev|Sustav omogućuje način zapisivanja kilometraže
+Obrazloženje|Potrebna je točna kilometraža koju prođe vozilo kako bi voditelji znali kada je potrebno odvesti auto na servis
+Način provjere|U sustavu je zapisana trenutna kilometraža automobila nakon zadnjeg servisa. Kada zaposlenik završava korištenje vozila treba upisati točnu kilometražu koju je prošao dok kilometraža koju zapisuje u zahtjevu je samo prijedlog maksimalne kilometraže koju misli koristiti. Kada napiše kilometražu ona se automatski zbraja u trenutnu kilometražu koja će postati crvena ako se taj broj približi 20000 km jer bih tada taj auto trebao ići na servis. Taj broj voditelj vraća na 0 nakon servisa
+Prioritet|3
+Izvor|Voditelj voznog parka
+
+Identifikator|FZ-10
+-|-
+Zahtjev|Sustav omogućuje način praćenja zadnjeg servisa i registracije
+Obrazloženje|Potrebno je zabilježiti datum kada je automobil zadnji put bio na servisu ili kada se registrirao za bolje praćenje sistema
+Način provjere|Za svako vozilo je zapisano kada je zadnji put bio na servisu i kada se registrirao te broj dana koliko je prošlo od servisa ili registracije. Ako se taj broj približi 365 postat će crven isto kao za kilometražu. Nakon obavljenog servisa u sustavu se zapisuje trenutačni datum za buduće praćenje
+Prioritet|3
+Izvor|Voditelj voznog parka
+
+Identifikator|FZ-11
+-|-
+Zahtjev|Sustav omogućuje izrada izvještaja svih zaposlenika koji su vozili neko vozilo između servisa
+Obrazloženje|Kako bi voditelji znali tko je kada vozio koje vozilo kada se svi podatci restartiraju nakon obavljenog servisa potrebni su podatci svih osoba koje su vozile vozilo
+Način provjere|Na popisu će biti prikazani svi zaposlenici koji su koristili vozilo između prijašnjeg servisa i trenutnog servisa
+Prioritet|4
+Izvor|Voditelj voznog parka
+
+Identifikator|FZ-12
+-|-
+Zahtjev|Sustav omogućuje ručni unos svih novih zaposlenika
+Obrazloženje|Ako se nova osoba zaposli tada voditelji ručno zapisuju novu osobu u sustav tako da ne može bilo tko ući u sustav
+Način provjere|Voditelj sam unosi sve važne podatke koji će se automatski slati u zahtjevima kao što su ime i prezime ili radno mjesto zaposlenika
+Prioritet|3
+Izvor|Voditelj voznog parka
+
 ### 3.1. Dinamika realizacije zahtjeva
+U inicijalnoj verziji softvera realizirani su samo zahtjevi s najvećim prioritetom što su:
+* FZ-1 - Prijava radnika u sustav
+* FZ-2 - Sustav će omogućiti prikaz svih službenih vozila u sustavu
+* FZ-3 - Za svakog zaposlenika, sustav će omogućiti odabir svakog vozila za rezervaciju
+* FZ-4 - Za svakog zaposlenika, sustav omogućuje slanje zahtjeva za rezervaciju automobila
+* FZ-5 - Za svakog voditelja, sustav omogućuje primanje i odbijanje ili odobravanje zahtjeva
+* FZ-6 - Sustav omogućava prestanak korištenja nekog automobila
+
+U narednim verzijama će biti realizirani ostali zahtjevi:
+* FZ-7 - Sustav omogućava pregled svakog službenog vozila
+* FZ-8 - Samo za voditelje, sustav omogućuje promjenu stanja vozila
+* FZ-9 - Sustav omogućuje način zapisivanja kilometraže
+* FZ-10 - Sustav omogućuje način praćenja zadnjeg servisa i registracije
+* FZ-11 - Sustav omogućuje izrada izvještaja svih zaposlenika koji su vozili neko vozilo između servisa
+* FZ-12 - Sustav omogućuje ručni unos svih novih zaposlenika
 
 ## 4. Nefunkcionalni zahtjev
 ### 4.1. Izgled softvera
