@@ -1,4 +1,4 @@
-# Specifikacija softverskih zahtjeva za Vozni Park
+# Specifikacija softverskih zahtjeva za Vozni Par
 Kolegij: Programsko inženjerstvo
 
 Akademska godina: 2025.
