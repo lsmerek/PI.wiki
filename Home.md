@@ -173,11 +173,28 @@ U narednim verzijama će biti realizirani ostali zahtjevi:
 
 ## 4. Nefunkcionalni zahtjev
 ### 4.1. Izgled softvera
+* NFZ-1 - Sustav će imati grafičko interakcijsko sučelje s korisnikom
+* NFZ-2 - Sustav će koristiti formalan to jest korporativan stil
+
 ### 4.2. Upotrebljivost softvera
+* NFZ-3 - Sustav će ponuditi mehanizme koji će smanjiti pogrešan unos kod ispunjavanja zahtjeva
+* NFZ-4 - Sustav će biti lak za korištenje osobama s poteškoćama
+
 ### 4.3. Performanse softvera
+* NFZ-5 - Sustav će biti brz u unošenju podatka jer uključuje dijelove samostalnog unošenja
+* NFZ-6 - Sustav će biti moguć koristiti 24 sata na dan 365 dana u godini
+* NFZ-7 - Sustav će omogućiti 100 korisnika simultanog korištenja
+
 ### 4.4. Izvođenje softvera i okruženje
+* NFZ-8 - Sustav će raditi na Samsung i Iphone uređajima
+* NFZ-9 - Sustav može raditi na računalima s instaliranim Windows 10
+
 ### 4.5. Sigurnost i privatnost
+* NFZ-10 - Sustav će omogućiti odobrenje zahtjeva isključivo voditeljima
+* NFZ-11 - Sustav će omogućiti zaštitu podataka korisnika aplikacije
+
 ### 4.6. Ostalo
+Nema još nefunkcionalnih zahtjeva za dodatno naglašavanje
 
 ## 5. Skice zaslona
 skica
