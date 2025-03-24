@@ -197,4 +197,14 @@ U narednim verzijama će biti realizirani ostali zahtjevi:
 Nema još nefunkcionalnih zahtjeva za dodatno naglašavanje
 
 ## 5. Skice zaslona
-s
+### 5.1. Skica zaslona za prijavu u sustav
+![20250324_160256](https://github.com/user-attachments/assets/49116c6c-2d47-4e28-a154-03ef282da55d)
+
+### 5.2. Skica zaslona za odabir službenog vozila
+![20250324_160320](https://github.com/user-attachments/assets/76005a38-f8e1-4bb7-aba7-d0becf292a0e)
+
+### 5.3. Skica zaslona za pregled i promjenu stanja vozila (voditelji)
+![20250324_160336](https://github.com/user-attachments/assets/acb36e0c-3ed6-4c37-8b0a-7f950982570c)
+
+### 5.4. Skica zaslona za slanje zahtjeva za rezervaciju vozila (zaposlenici)
+![20250324_160330](https://github.com/user-attachments/assets/2e27b7c8-b841-4830-98c0-97d229b7121d)
