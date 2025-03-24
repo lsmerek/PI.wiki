@@ -197,4 +197,4 @@ U narednim verzijama će biti realizirani ostali zahtjevi:
 Nema još nefunkcionalnih zahtjeva za dodatno naglašavanje
 
 ## 5. Skice zaslona
-sk
+s
