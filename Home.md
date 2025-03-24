@@ -66,6 +66,9 @@ Način provjere|Upis valjanih podataka omogućuje ulaz u sustav dok krivo ispisa
 Prioritet|1
 Izvor|Voditelj i zaposlenici voznog parka
 
+Skica prijave u sustav:
+![20250324_160256](https://github.com/user-attachments/assets/cb2e52c5-c95b-4d46-9f1e-f02df88f87ac)
+
 Identifikator|FZ-2
 -|-
 Zahtjev|Sustav će omogućiti prikaz svih službenih vozila u sustavu
@@ -73,6 +76,9 @@ Obrazloženje|U sustavu trebaju biti prikazani sva moguća vozila makar su u upo
 Način provjere|Moguć će biti pregled svih vozila te odabir bilo kojeg vozila koje se može odabrati na strani zaposlenika
 Prioritet|1
 Izvor|Voditelj i zaposlenici voznog parka
+
+Skica pregleda svih vozila:
+![20250324_160320](https://github.com/user-attachments/assets/74d08e9e-f0bb-4b5b-918f-57d18651baad)
 
 Identifikator|FZ-3
 -|-
@@ -89,6 +95,9 @@ Obrazloženje|Potrebno je ispuniti zahtjev u kojem se nalaze svi potrebni podatc
 Način provjere|Kada je zaposlenik odabrao auto upisuje datum odlaska i dolaska, maksimalnu kilometražu koju misli iskoristiti, mjesto na koje misli otići i razlog uzimanja vozila. Osnovne podatke kao ime i prezime sustav automatski zapisuje kada se šalje zahtjev voditelju
 Prioritet|1
 Izvor|Zaposlenici voznog parka
+
+Skica slanja zahtjeva za rezervaciju vozila:
+![20250324_160330](https://github.com/user-attachments/assets/97170d6a-2e90-47ad-b103-d067ec4c5e6f)
 
 Identifikator|FZ-5
 -|-
@@ -113,6 +122,9 @@ Obrazloženje|Kako bi voditelji lakše pratili stanje vozila mogu odabrati vozil
 Način provjere|Korisnik odabire vozilo po želji te piše je li vozilo u uporabi ili servisu, Kada je zadnji put bio registriran i na servisu te povijest osoba koje su vozile to vozilo uključujući njihove zahtjeve.
 Prioritet|2
 Izvor|Voditelj voznog parka
+
+Skica pregleda službenog vozila:
+![20250324_160336](https://github.com/user-attachments/assets/3ec4778a-84ae-4c45-9298-2b8ffc89eac6)
 
 Identifikator|FZ-8
 -|-
